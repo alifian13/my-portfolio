@@ -6,7 +6,7 @@ export const portfolioData = {
   contact: {
     email: "ilhamralifian@gmail.com",
     // Ganti dengan nomor WhatsApp aktif Anda dalam format internasional tanpa '+' (contoh: "6281234567890")
-    whatsapp: "628XXXXXXXXXX",
+    whatsapp: "6285325814769",
     area: "Yogyakarta, Klaten, Magelang & Online Seluruh Indonesia",
     github: "https://github.com/Alifian13",
     linkedin: "https://linkedin.com/in/rizky-alifian-ilham-0a7a563a6",
