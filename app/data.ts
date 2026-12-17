@@ -1,10 +1,71 @@
 export const portfolioData = {
   name: "Rizky Alifian Ilham",
-  role: "Software Developer | Mobile App Developer | Web Developer | UI/UX Enthusiast",
-  about: "Computer science graduate from Yogyakarta University of Technology with a strong interest in Technology, Customer Relations, and Operations Management. I have honed my communication skills through various campus activities and part-time work in customer relations. With the ability to design effective communication strategies to build strong relationships with customers and teams, I am ready to contribute to building positive relationships between companies and their audiences.",
+  role: "Software Developer | Mobile App Developer | Web Developer | Operational Automation",
+  about: "Computer science graduate from Yogyakarta University of Technology with a strong interest in Technology, Customer Relations, and Operations Management. Berpengalaman mengembangkan aplikasi mobile, web modern, serta sistem automasi alur kerja operasional perusahaan (verifikasi dokumen & validasi data).",
   profileImage: "/images/pp.png",
+  contact: {
+    email: "ilhamralifian@gmail.com",
+    // Ganti dengan nomor WhatsApp aktif Anda dalam format internasional tanpa '+' (contoh: "6281234567890")
+    whatsapp: "628XXXXXXXXXX",
+    area: "Yogyakarta, Klaten, Magelang & Online Seluruh Indonesia",
+    github: "https://github.com/Alifian13",
+    linkedin: "https://linkedin.com/in/rizky-alifian-ilham-0a7a563a6",
+  },
+  services: [
+    {
+      badge: "Paling Populer untuk UMKM",
+      name: "Landing Page & Web Profil Bisnis",
+      price: "Mulai Rp 350.000",
+      turnaround: "Estimasi 2–4 hari",
+      description:
+        "Cocok untuk kafe, restoran, klinik, bengkel, rental, kos, atau jasa lokal yang ingin tampil profesional di Google & Instagram.",
+      features: [
+        "Desain modern & responsif (rapi di HP maupun laptop)",
+        "Tombol order / konsultasi langsung ke WhatsApp",
+        "Integrasi Google Maps, jam buka, galeri & testimoni",
+        "Gratis deploy & subdomain awal (siap tambah domain .com/.id)",
+        "Gratis revisi tampilan hingga sesuai kebutuhan",
+      ],
+      ctaMessage:
+        "Halo Rizky, saya tertarik dengan Paket Landing Page & Web Profil Bisnis (mulai Rp 350rb). Boleh diskusi dulu?",
+    },
+    {
+      badge: "Siap Kelola Mandiri",
+      name: "Web Katalog, Booking & Sistem Bisnis",
+      price: "Mulai Rp 850.000",
+      turnaround: "Estimasi 5–10 hari",
+      description:
+        "Untuk bisnis yang butuh katalog produk/menu dinamis, sistem reservasi/booking jadwal, atau dashboard admin sederhana.",
+      features: [
+        "Panel admin untuk update produk, harga, atau jadwal sendiri",
+        "Form pemesanan / booking otomatis terkirim ke WhatsApp & database",
+        "Struktur cepat & ramah SEO Google (Next.js / Laravel)",
+        "Dukungan database MySQL / PostgreSQL & laporan sederhana",
+        "Panduan penggunaan + garansi maintenance awal",
+      ],
+      ctaMessage:
+        "Halo Rizky, saya tertarik dengan Paket Web Katalog / Booking Bisnis (mulai Rp 850rb). Boleh diskusi kebutuhan saya?",
+    },
+    {
+      badge: "Spesialisasi Operasional",
+      name: "Aplikasi Mobile & Automasi Alur Kerja",
+      price: "Mulai Rp 1.500.000+",
+      turnaround: "Menyesuaikan ruang lingkup",
+      description:
+        "Solusi khusus untuk bisnis/instansi yang ingin memangkas kerja manual: aplikasi Flutter, automasi verifikasi dokumen, dan validasi data.",
+      features: [
+        "Automasi verifikasi kelengkapan dokumen & validasi data otomatis",
+        "Dashboard monitoring status operasional & approval tim",
+        "Aplikasi Mobile Android/iOS (Flutter) terhubung API & database",
+        "Integrasi ekspor Excel/PDF & notifikasi otomatis",
+        "Konsultasi alur kerja gratis sebelum mulai pengerjaan",
+      ],
+      ctaMessage:
+        "Halo Rizky, saya butuh pembuatan aplikasi / sistem automasi operasional (verifikasi/validasi). Boleh konsultasi dulu?",
+    },
+  ],
   skills: [
-    "Flutter", "Express.js", "Clean Architecture", "PHP", "Laravel", "Next.js", "Tailwind CSS", "Git & GitHub", "MySql", "SQLite"
+    "Flutter", "Express.js", "Clean Architecture", "PHP", "Laravel", "Next.js", "Tailwind CSS", "Document Verification Automation", "Workflow Validation", "Git & GitHub", "MySql", "SQLite"
   ],
   projects: [
     {

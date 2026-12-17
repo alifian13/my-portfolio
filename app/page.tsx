@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { portfolioData } from "./data";
 
@@ -77,11 +78,17 @@ export default function Home() {
               Let's collaborate to build something great.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+              <Link
+                href="/services"
+                className="px-7 py-3.5 bg-red-600 text-white font-bold rounded-full hover:bg-red-500 transition-transform hover:scale-105 text-center shadow-lg shadow-red-900/30"
+              >
+                Jasa &amp; Demo &rarr;
+              </Link>
               <a
                 href="#work"
-                className="px-8 py-3.5 bg-white text-black font-bold rounded-full hover:bg-gray-200 transition-transform hover:scale-105 text-center"
+                className="px-7 py-3.5 bg-white text-black font-bold rounded-full hover:bg-gray-200 transition-transform hover:scale-105 text-center"
               >
-                Lihat Proyek &rarr;
+                Lihat Proyek
               </a>
             </div>
           </div>
@@ -218,10 +225,23 @@ export default function Home() {
                 02
               </span>
               <h3 className="text-xl font-bold mb-4 uppercase tracking-wide text-zinc-200">
-                Research &<br />
-                Algorithms
+                Operational &amp;<br />
+                Document Automation
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed mb-8">
+                Membangun sistem automasi verifikasi dokumen dan validasi data
+                operasional untuk memangkas pengecekan manual, mempercepat
+                approval, dan meminimalkan human error.
+              </p>
+            </div>
+            <div className="bg-[#111] p-8 rounded-3xl border border-white/5 md:col-span-2">
+              <span className="text-4xl font-light text-zinc-600 mb-6 block">
+                03
+              </span>
+              <h3 className="text-xl font-bold mb-4 uppercase tracking-wide text-zinc-200">
+                Research &amp; Adaptive Algorithms
+              </h3>
+              <p className="text-sm text-zinc-400 leading-relaxed">
                 Menerapkan algoritma cerdas seperti Rule-Based dan Clustering
                 untuk menciptakan solusi inovatif dan adaptif pada permasalahan
                 dunia nyata.
@@ -521,7 +541,7 @@ export default function Home() {
 
           <div className="lg:w-1/2 flex flex-col justify-center space-y-4">
             <a
-              href="mailto:emailkamu@gmail.com"
+              href={`mailto:${portfolioData.contact.email}`}
               className="bg-[#111] border border-white/5 p-6 rounded-2xl flex justify-between items-center group hover:border-white/20 transition-colors"
             >
               <div>
@@ -529,7 +549,7 @@ export default function Home() {
                   Email
                 </p>
                 <p className="text-lg font-medium text-zinc-200">
-                  ilhamralifian@gmail.com
+                  {portfolioData.contact.email}
                 </p>
               </div>
               <span className="text-zinc-600 group-hover:text-white transition-colors">

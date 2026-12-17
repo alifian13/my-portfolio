@@ -15,22 +15,28 @@ export default function Navbar() {
           {portfolioData.name.split(" ")[0]}<span className="text-red-500 font-extrabold">.</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
-          <a href="#" className="hover:text-white transition-colors">Home</a>
-          <a href="#work" className="hover:text-white transition-colors">Work</a>
-          <a href="#what" className="hover:text-white transition-colors">What I Can Do</a>
-          <a href="#about" className="hover:text-white transition-colors">About Me</a>
-          <a href="#award" className="hover:text-white transition-colors">Achievement</a>
-          <a href="#certificates" className="hover:text-white transition-colors">Certifications</a>
+        <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-400">
+          <Link href="/" className="hover:text-white transition-colors">Home</Link>
+          <Link href="/#work" className="hover:text-white transition-colors">Work</Link>
+          <Link href="/#what" className="hover:text-white transition-colors">Capabilities</Link>
+          <Link href="/#about" className="hover:text-white transition-colors">About</Link>
+          <Link href="/#certificates" className="hover:text-white transition-colors">Certifications</Link>
+          <Link
+            href="/services"
+            className="text-white hover:text-red-400 transition-colors flex items-center gap-2 font-semibold"
+          >
+            <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse" />
+            Jasa &amp; Demo
+          </Link>
         </nav>
 
         <div className="flex items-center gap-4">
-          <a href="#contact" 
+          <Link href="/services" 
             className="px-5 py-2 bg-white text-black text-xs md:text-sm font-bold rounded-full hover:bg-zinc-200 transition-all hover:scale-105 active:scale-95 flex items-center gap-2 shadow-md"
           >
-            Hire Me
+            Pesan Web/App
             <span className="text-xs font-black">&rarr;</span>
-          </a>
+          </Link>
 
           <button 
             onClick={() => setIsOpen(!isOpen)} 
@@ -50,11 +56,12 @@ export default function Navbar() {
 
       {isOpen && (
         <div className="md:hidden mt-3 bg-[#111111]/95 backdrop-blur-xl border border-white/10 rounded-2xl p-6 flex flex-col gap-4 text-center text-sm font-medium text-zinc-300 shadow-2xl">
-          <a href="#" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Home</a>
-          <a href="#work" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Work</a>
-          <a href="#about" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">About</a>
-          <a href="#recognition" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Recognition</a>
-          <a href="#certificates" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Certifications</a>
+          <Link href="/" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Home</Link>
+          <Link href="/services" onClick={() => setIsOpen(false)} className="py-2 text-red-400 font-bold border-b border-white/5">Jasa &amp; Demo Interaktif</Link>
+          <Link href="/#work" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Work</Link>
+          <Link href="/#about" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">About</Link>
+          <Link href="/#certificates" onClick={() => setIsOpen(false)} className="py-2 hover:text-white border-b border-white/5">Certifications</Link>
+          <Link href="/#contact" onClick={() => setIsOpen(false)} className="py-2 hover:text-white">Contact</Link>
         </div>
       )}
     </header>
